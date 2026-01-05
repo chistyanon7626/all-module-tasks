@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f2f2f2;
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box;
+    color: #333333 ;
+
+}
+.header{
+    background-color:#4da6ff;
+    text-align: center;
+    padding: 10px;
+}
+#h1{
+    color: #ffffff;
+    }
+#small{ color: #f0f8ff;
+
+}
+/* start of nav bar */
+.nav-bar{
+    background-color: #3399ff;
+    height: 30px;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+ul li {
+    margin: 0 15px;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 10px;
+
+
+}
+ul li a:hover{
+    cursor: pointer;
+    background-color: #1d64ac;
+    color: rgb(255, 244, 97);
+
+}
+.nav-bar a {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.nav-bar a:hover {
+    background-color: #1d64ac;
+    color: #fff461;
+}
+/* end of nav bar */
+
+/* Start of hero section */
+.hero{
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    margin: 0 auto;
+
+}
+.hero-h2{
+    font-size: 28px;
+       color:#004080 ;
+       
+}
+.hero-p{
+    color: #333333;
+   
+}
+.hero-button{
+    background-color:#3399ff ;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px 10px;
+}
+.hero-button {
+    transition: background-color 0.3s ease;
+}
+.hero-button:hover{
+   background-color:#2673cc;
+}
+
+/* end of hero section */
+
+/* Start of about sections */
+
+.about-me{
+    background-color:#fffaf0 ;
+     gap: 20px;
+     display: flex;
+     align-items: center;
+     flex-wrap: wrap; /* helps small screens */
+    justify-content: center;
+}
+.about-p{
+    color: #444444 ;
+    text-align: center;
+    margin: 0 auto;
+    }
+
+.about-img{
+    width: 300px;
+    border-radius: 20px;
+    display: flex;
+    margin: 0 auto;
+    
+}
+#bold{
+    font-weight: bold;
+    color: #ff6600;
+}
+/* ed of about section */
+
+/* start skills section */
+.skill{
+    background-color:#e6f7ff ;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    
+   
+    
+}
+.skill-list{
+    
+    display: flex;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-decoration: none;
+    margin: 0 auto;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+
+}
+#red{
+    color: rgb(45, 161, 228);
+}
+/* end of skills sections */
+
+ /* start of card styling */
+ .card-section{
+    
+    display: flex;          
+    justify-content: center; 
+    
+    text-align: center;
+    margin: 0 auto;
+    gap: 20px;
+    
+    
+ }
+ .card{
+    align-items: center;
+    padding: 25px 25px;
+    height: 150px;
+    width: 300px;
+    text-align: center;
+    margin: 10px auto;
+    justify-content: center;
+    display: flex;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3) ;
+    border: lightgray; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 20px;
+    background: rgb(41, 219, 250);
+    margin: 0; 
+    }
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+ .card-h2{
+    color:#004080 ;
+ }
+ .card-p{
+    color:#333333 ;
+ }
+ /* end of card section */
+
+ /* start of form section */
+.contact{
+    background:rgb(127, 182, 255);
+    padding: 40px 60px;
+    display: flex;
+    justify-content: center;
+    
+}
+form{
+    background: white;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    
+}
+/* this one is new to me */
+input:focus,
+textarea:focus {
+    border-color: #3399ff;
+    box-shadow: 0 0 0 2px rgba(51, 153, 255, 0.3);
+    outline: none;
+} 
+input, textarea, select {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+legend{
+    font-size: larger;
+    color: darkblue;
+    margin-bottom: 5px;
+}
+.form-group{
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+ 
+}
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    display: block;
+    color: rgb(75, 75, 75);
+    
+}
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    font-size: large;
+}
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    font-size: large;
+}
+select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    font-size: large;
+}
+.submit{
+    background: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+.clear{background: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+.submit, .clear {
+    transition: background-color 0.3s ease;
+}
+
+.submit:hover, .clear:hover {
+    background: darkblue;
+}
+
+    footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #3399ff;
+    color: white;
+    font-size: 14px;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+
